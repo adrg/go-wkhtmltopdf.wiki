@@ -10,11 +10,11 @@ sudo ldconfig
 #### Fedora
 
 ```bash
-dnf localinstall wkhtmltox.rpm
+sudo dnf localinstall wkhtmltox.rpm
 ```
 
 #### CentOS
 
 ```bash
-yum localinstall wkhtmltox.rpm
+sudo  yum localinstall wkhtmltox.rpm
 ```
